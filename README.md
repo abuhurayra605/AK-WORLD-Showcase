@@ -12,6 +12,19 @@
 
 **A modern digital experience built with creativity, technology and purpose.**
 
+<a href="https://akworldbd.netlify.app/">
+  <img src="https://img.shields.io/badge/🌐_VISIT_LIVE_WEBSITE-AK%20WORLD-00C9FF?style=for-the-badge">
+</a>
+<a href="https://github.com/abuhurayra605/AK-WORLD-Showcase">
+  <img src="https://img.shields.io/badge/VIEW-SOURCE_SHOWCASE-181717?style=for-the-badge&logo=github">
+</a>
+
+## 🌐 Live Website Preview
+
+**Explore the actual AK WORLD website:**
+
+[🚀 OPEN AK WORLD LIVE](https://akworldbd.netlify.app/)
+
 [Explore Repository](https://github.com/abuhurayra605/AK-WORLD-Showcase)
 
 </div>
