@@ -25,6 +25,12 @@
 
 [🚀 OPEN AK WORLD LIVE](https://akworldbd.netlify.app/)
 
+<div align="center">
+
+<img src="assets/ak-world-homepage-preview.jpg" alt="AK WORLD Homepage Preview" width="100%">
+
+</div>
+
 [Explore Repository](https://github.com/abuhurayra605/AK-WORLD-Showcase)
 
 </div>
